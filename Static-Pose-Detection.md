@@ -8,12 +8,12 @@ The following are standard finger posing terms and how to detect them.
 Finger Flexion is bending of a finger at the proximal joint. As such it can be measured by detecting the angle from the metacarpal to the proximal joint as measured in the direction of closing the hand into a fist.
 
 ### Finger Flexion of 0 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/a4f36d9c-9de2-45ce-b20b-c60039e29c43)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/ddaec43c-300b-417e-b26e-599602c2b60d)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/0a4bbde8-c349-421c-a41b-c98c460adca1)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/d67e235e-da49-4f61-803b-7448cba98796)
 
 ### Finger Flexion of 90 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/d9f49c43-ba3c-4b8b-8ba6-caf6f96f6ed6)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/8e319e70-0d20-403c-b185-7108be87ddf2)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/f873c1fe-44db-4d91-968b-f63f603bbbcc)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/122812b8-6a41-4894-b0bc-40d7aecf758c)
 
 ## Finger Curl
 Finger Curl is the bending of the finger at the intermediate and distal joints. As such it can be measured by detecting the angle from the proximal to the distal joint as measured in the direction of closing the hand into a fist.
