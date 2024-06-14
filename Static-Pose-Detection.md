@@ -30,11 +30,11 @@ Finger Curl is the bending of the finger at the intermediate and distal joints. 
 Finger Abduction is the separation of fingers at the proximal joint. As such it can be measured by detecting the angle between the two selected fingers at the proximal joint as measured orthogonal to the direction of closing the hand into a fist.
 
 ### Index to Middle Abduction of 0 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/ce8f3ea8-ba09-4831-ac85-55fba0f25308)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/6485215a-b549-40b0-af5f-a37a1b6345e0)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/e57a73e9-7059-458c-af07-10478f4be85f)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/66a39958-3fa1-4431-b5b4-17ea1f9b6e55)
 
 ### Index to Middle Abduction of 30 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/2704ff53-f32e-4141-967c-e37951aefa1e)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/36fe4588-6c5e-4794-94e2-f4a7913fe389)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/106dfa20-10b6-47d4-abb6-d20704176ad8)
+![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/05a4b138-7645-4991-aaff-09d6e24bf785)
 
 
