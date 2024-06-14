@@ -18,24 +18,24 @@ Finger Flexion is bending of a finger at the proximal joint. As such it can be m
 ## Finger Curl
 Finger Curl is the bending of the finger at the intermediate and distal joints. As such it can be measured by detecting the angle from the proximal to the distal joint as measured in the direction of closing the hand into a fist.
 
-### Finger Curl of 0 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/16955884-42bc-4c5b-b583-799801dfd4a9)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/be248ea1-d1cc-4e1e-b2a7-8e0f478815a9)
+| Finger Curl of 0 degrees |
+| :---: |
+| ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/16955884-42bc-4c5b-b583-799801dfd4a9) ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/be248ea1-d1cc-4e1e-b2a7-8e0f478815a9) |
 
-### Finger Curl of 180 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/5834af56-8c11-4385-bd91-887381771daa)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/cf0b7a80-054b-44d0-8782-cbfd63d450b2)
+| Finger Curl of 180 degrees |
+| :---: |
+| ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/5834af56-8c11-4385-bd91-887381771daa) ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/cf0b7a80-054b-44d0-8782-cbfd63d450b2) |
 
 ## Finger Abduction
 Finger Abduction is the separation of fingers at the proximal joint. As such it can be measured by detecting the angle between the two selected fingers at the proximal joint as measured orthogonal to the direction of closing the hand into a fist.
 
-### Index to Middle Abduction of 0 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/e57a73e9-7059-458c-af07-10478f4be85f)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/66a39958-3fa1-4431-b5b4-17ea1f9b6e55)
+| Index to Middle Abduction of 0 degrees |
+| :---: |
+| ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/e57a73e9-7059-458c-af07-10478f4be85f) ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/66a39958-3fa1-4431-b5b4-17ea1f9b6e55) |
 
-### Index to Middle Abduction of 30 degrees
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/106dfa20-10b6-47d4-abb6-d20704176ad8)
-![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/05a4b138-7645-4991-aaff-09d6e24bf785)
+| Index to Middle Abduction of 30 degrees |
+| :---: |
+| ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/106dfa20-10b6-47d4-abb6-d20704176ad8) ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/05a4b138-7645-4991-aaff-09d6e24bf785) |
 
 # Theory of Operation
 Pose detection would occur by taking the current tracked hand pose (in the XRHandTracker) and comparing it to a set of hand-poses. The pose with the smallest error is checked against a tolerance-threshold, and if it's a good enough match, the pose is reported.
@@ -68,10 +68,10 @@ float to_error(float measured, float angle, float tolerance)
         return 1;
 
     // Calculate the distance
-    float d= std::fabs(measured - angle) / tolerance;
+    float d = std::fabs(measured - angle) / tolerance;
 
     // Clamp to the range 0..1
-    d= std::clamp(d, 0, 1);
+    d = std::clamp(d, 0, 1);
 
     // Calculate smoothstep (cubic hermite) response
     return d * d * (3 - 2 * d);
@@ -81,3 +81,7 @@ float to_error(float measured, float angle, float tolerance)
 This produces a smooth from 0 to 1 as the angle error rises to the tolerance.
 
 ![image](https://github.com/Malcolmnixon/GodotXRHandPoseDetector/assets/1863707/e59cdf3d-e47b-45b7-81f2-a2b3495e2a8c)
+
+# Example Hand Poses
+
+
